@@ -1,0 +1,18 @@
+{
+  "name": "vocab-builder-server",
+  "version": "1.0.0",
+  "description": "Backend (Node + Express + MongoDB) for vocab-builder CRUD app",
+  "main": "app.js",
+  "scripts": {
+    "dev": "nodemon app",
+    "start": "node app"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.19.2",
+    "mongodb": "4.1",
+    "mongoose": "^8.4.0",
+    "vue-router": "^4.6.4"
+  }
+}
